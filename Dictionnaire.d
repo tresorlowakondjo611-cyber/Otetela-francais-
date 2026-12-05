@@ -1,0 +1,2 @@
+Bonjour = moyo
+Merci = losaka
